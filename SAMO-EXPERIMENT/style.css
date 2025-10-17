@@ -1,0 +1,56 @@
+/*
+Theme Name: Group2 - Boris - test
+Author: Samo-test
+Version: 1.1
+Text Domain: agrocontractor
+*/
+
+/* ||BLOG|| */
+.post-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+.author-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.date-box {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #809A1B;
+    color: #fff;
+    padding: 4px 6px;
+    border-radius: 4px;
+    text-align: center;
+}
+.image-wrapper {
+    position: relative;
+    display: inline-block;
+}
+.image-wrapper img {
+    display: block;
+    width: 100%;
+}
+.centered {
+    display: flex;
+    justify-content: center;
+}
+.pagination {
+    text-align: center;
+}
+.pagination a {
+    display: inline-block;
+    width: 40px;
+    line-height: 40px;
+    border-radius: 50%;
+    background: #eee;
+    color: #333;
+}
+.pagination .active {
+    background: #809A1B;
+    color: #fff;
+}
